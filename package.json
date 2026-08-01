@@ -1,0 +1,9 @@
+{
+  "name": "availability-dashboard",
+  "version": "1.0.0",
+  "description": "A simple dashboard for toggling user availability",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
